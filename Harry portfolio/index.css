@@ -1,0 +1,22 @@
+body{
+	background-color:gray;
+	color:white;
+}
+#main{
+	background-color:black;
+	padding:30px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+  background-color:gray;
+}
+
+.container div {
+  background-color:black;
+  margin: 10px;
+  padding: 20px;
+  font-size: 30px;
+}
+
